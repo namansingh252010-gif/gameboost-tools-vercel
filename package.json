@@ -1,0 +1,12 @@
+{
+  "name": "gameboost-tools-vercel",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "vercel dev",
+    "build": "echo 'no build needed'"
+  },
+  "dependencies": {
+    "jsonwebtoken": "^9.0.0"
+  }
+}

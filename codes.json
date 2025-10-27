@@ -1,0 +1,22 @@
+[
+  {
+    "code": "DAY20",
+    "subscription_days": 1,
+    "note": "\u20b920 for 1 day"
+  },
+  {
+    "code": "WEEK50",
+    "subscription_days": 7,
+    "note": "\u20b950 for 1 week"
+  },
+  {
+    "code": "MONTH100",
+    "subscription_days": 30,
+    "note": "\u20b9100 for 1 month"
+  },
+  {
+    "code": "FREE-DEMO",
+    "subscription_days": 0,
+    "note": "gives temporary token only"
+  }
+]
